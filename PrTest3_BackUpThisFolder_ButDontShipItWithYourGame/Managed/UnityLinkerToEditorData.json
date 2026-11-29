@@ -521,6 +521,14 @@
             "icon": null
           },
           {
+            "name": "TrailRenderer",
+            "scenes": [
+              "Assets/Samples/Cardboard XR Plugin (DPI Calibration Fork)/1.32.0-dpi.1/Hello Cardboard/Scenes/BdgetVR_Main_Scene.unity"
+            ],
+            "dependencyType": 0,
+            "icon": null
+          },
+          {
             "name": "Transform",
             "scenes": [],
             "dependencyType": 1,
