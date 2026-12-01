@@ -45,7 +45,10 @@ extern void CustomInterraction_Interact_m30E0636BAFEE89DAFA09216B37EE8C43F9750E6
 extern void CustomInterraction_Start_m907C29CF05C36D7F70B7B5CCF25D157B4FD19528 (void);
 extern void CustomInterraction_Update_m9EED4686465B8CE5F15A68FF48D0BBE8031FC14A (void);
 extern void CustomInterraction__ctor_m4C87E29CA490B2020E8F80A86C9421BD08E08B9B (void);
-extern void OrbitingTrigger_Update_mA4ED1795521AED09707A113B89A6EC258D5EEB9A (void);
+extern void FaceAtPlayer_Update_m41728E11292127B85F2F6B4014B6ECCE6DD6C70E (void);
+extern void FaceAtPlayer__ctor_m04A5074FF19A44742DA67DDC7DE6E8D3569F89D3 (void);
+extern void OrbitingTrigger_OnTriggerEnter_m6F79EB010517942B6315CCD81747028966526EE0 (void);
+extern void OrbitingTrigger_OnTriggerExit_m5E1BBF149FF8BC4B087A5054207AE7DADA4EAF49 (void);
 extern void OrbitingTrigger__ctor_m9C7190DA5492055341C5A54B35C0F77E5AD34CA1 (void);
 extern void PlanetOrbit_Update_m9F5EE408E244FAFE2F4FFB4978F39D7A94A5F65F (void);
 extern void PlanetOrbit__ctor_mA45A168E5BA401398EBAF02639D38AE1A9CF0920 (void);
@@ -57,6 +60,10 @@ extern void SceneController__ctor_m9716569B18874456A7670484C5001303A31B8907 (voi
 extern void TeleportToPoint_Update_mDB4F9129A49ACD7DD4C06DF7C50DA31758305ED8 (void);
 extern void TeleportToPoint_Interact_m96B03C698B29BF3AD436918B272809D65D21FE19 (void);
 extern void TeleportToPoint__ctor_m7FC99F31F894670BFC0C4747F98992AD0C318030 (void);
+extern void VisibilityTrigger_OnTriggerEnter_m003963BB791BDACCD7E07D19C89F86FB9F101AF7 (void);
+extern void VisibilityTrigger_OnTriggerExit_m6722112FB799288024EEB5820B06943095F7BEA3 (void);
+extern void VisibilityTrigger_SetVisibility_mEC362F2E84D0785C9177702F32A8090D7FAF690D (void);
+extern void VisibilityTrigger__ctor_mA8447D8CEB2614607478A93ED13528295B8B21D9 (void);
 extern void VrModeController_get__isScreenTouched_mD72F14326F1D19F3AC970FD0ED9D0C5CD5C6CFB5 (void);
 extern void VrModeController_get__isVrModeEnabled_m8D8D68536E09FF2DEAD3795AF30A57BA6DF7C95F (void);
 extern void VrModeController_Start_m10BF77FE8B825D9640800D5DF7EF791A391FA49B (void);
@@ -75,7 +82,7 @@ extern void U3CStartXRU3Ed__11_System_Collections_IEnumerator_Reset_m68E417B4AC5
 extern void U3CStartXRU3Ed__11_System_Collections_IEnumerator_get_Current_mA5B431CDD509208CAECABF7E6CF63AE243E738E2 (void);
 extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (void);
 extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (void);
-static Il2CppMethodPointer s_methodPointers[68] = 
+static Il2CppMethodPointer s_methodPointers[75] = 
 {
 	CameraInteract_GetLatestHit_mE0D0FC01729686E05952F0A7876043F0548CB899,
 	CameraInteract_GetPlayerTransform_m2842FB5C7987A888828BC3662D90EFAA35E54C3A,
@@ -115,7 +122,10 @@ static Il2CppMethodPointer s_methodPointers[68] =
 	CustomInterraction_Start_m907C29CF05C36D7F70B7B5CCF25D157B4FD19528,
 	CustomInterraction_Update_m9EED4686465B8CE5F15A68FF48D0BBE8031FC14A,
 	CustomInterraction__ctor_m4C87E29CA490B2020E8F80A86C9421BD08E08B9B,
-	OrbitingTrigger_Update_mA4ED1795521AED09707A113B89A6EC258D5EEB9A,
+	FaceAtPlayer_Update_m41728E11292127B85F2F6B4014B6ECCE6DD6C70E,
+	FaceAtPlayer__ctor_m04A5074FF19A44742DA67DDC7DE6E8D3569F89D3,
+	OrbitingTrigger_OnTriggerEnter_m6F79EB010517942B6315CCD81747028966526EE0,
+	OrbitingTrigger_OnTriggerExit_m5E1BBF149FF8BC4B087A5054207AE7DADA4EAF49,
 	OrbitingTrigger__ctor_m9C7190DA5492055341C5A54B35C0F77E5AD34CA1,
 	PlanetOrbit_Update_m9F5EE408E244FAFE2F4FFB4978F39D7A94A5F65F,
 	PlanetOrbit__ctor_mA45A168E5BA401398EBAF02639D38AE1A9CF0920,
@@ -127,6 +137,10 @@ static Il2CppMethodPointer s_methodPointers[68] =
 	TeleportToPoint_Update_mDB4F9129A49ACD7DD4C06DF7C50DA31758305ED8,
 	TeleportToPoint_Interact_m96B03C698B29BF3AD436918B272809D65D21FE19,
 	TeleportToPoint__ctor_m7FC99F31F894670BFC0C4747F98992AD0C318030,
+	VisibilityTrigger_OnTriggerEnter_m003963BB791BDACCD7E07D19C89F86FB9F101AF7,
+	VisibilityTrigger_OnTriggerExit_m6722112FB799288024EEB5820B06943095F7BEA3,
+	VisibilityTrigger_SetVisibility_mEC362F2E84D0785C9177702F32A8090D7FAF690D,
+	VisibilityTrigger__ctor_mA8447D8CEB2614607478A93ED13528295B8B21D9,
 	VrModeController_get__isScreenTouched_mD72F14326F1D19F3AC970FD0ED9D0C5CD5C6CFB5,
 	VrModeController_get__isVrModeEnabled_m8D8D68536E09FF2DEAD3795AF30A57BA6DF7C95F,
 	VrModeController_Start_m10BF77FE8B825D9640800D5DF7EF791A391FA49B,
@@ -146,7 +160,7 @@ static Il2CppMethodPointer s_methodPointers[68] =
 	UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033,
 	UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1,
 };
-static const int32_t s_InvokerIndices[68] = 
+static const int32_t s_InvokerIndices[75] = 
 {
 	23900,
 	23864,
@@ -188,6 +202,9 @@ static const int32_t s_InvokerIndices[68] =
 	13759,
 	13759,
 	13759,
+	10407,
+	10407,
+	13759,
 	13759,
 	13759,
 	13759,
@@ -197,6 +214,10 @@ static const int32_t s_InvokerIndices[68] =
 	13759,
 	13759,
 	13759,
+	13759,
+	10407,
+	10407,
+	10217,
 	13759,
 	13364,
 	13364,
@@ -221,7 +242,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
 const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
 {
 	"Assembly-CSharp.dll",
-	68,
+	75,
 	s_methodPointers,
 	0,
 	NULL,
