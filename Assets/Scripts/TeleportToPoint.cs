@@ -4,7 +4,7 @@ public class TeleportToPoint : Interactive
 {
     public GameObject teleportPoint;
     private Vector3 pointPosition;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    //private Quaternion pointRotation;
     void Update()
     {
         // Get the coordinates of the teleport point
@@ -14,7 +14,10 @@ public class TeleportToPoint : Interactive
     public new void Interact()
     {
         RaycastHit hit = CameraInteract.GetLatestHit();
-        CameraInteract.GetPlayerTransform().position = pointPosition;
+        Transform player = CameraInteract.GetPlayerTransform();
+
+        player.position = pointPosition;
+        player.rotation = teleportPoint.transform.rotation;
     }
 }
 
