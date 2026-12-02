@@ -11,6 +11,7 @@ public class VisibilityTrigger : MonoBehaviour
     void Start()
     {
         invisibleLayer = LayerMask.NameToLayer("Invisible");
+        originalLayer = LayerMask.NameToLayer("Default");
     }
 
 
@@ -18,7 +19,8 @@ public class VisibilityTrigger : MonoBehaviour
     {
         if (other.gameObject.tag == "Player")
         {
-            SetVisibility(false);
+            //SetVisibility(true);
+            ToggleVisibility();
         }
     }
 
@@ -27,13 +29,30 @@ public class VisibilityTrigger : MonoBehaviour
     {
         if (other.gameObject.tag == "Player")
         {
-            SetVisibility(true);
+            //SetVisibility(false);
+            ToggleVisibility();
+        }
+    }
+
+    private void ToggleVisibility()
+    {
+        foreach (GameObject obj in targetObjects)
+        {
+            if (obj.layer == originalLayer)
+            {
+                obj.layer = invisibleLayer;
+            }
+            else if (obj.layer == invisibleLayer)
+            {
+                
+                obj.layer = originalLayer;
+            }
         }
     }
 
     private void SetVisibility(bool visible)
     {
-        
+        /*
         foreach (GameObject obj in targetObjects)
         {
             if (obj != null)
@@ -41,7 +60,7 @@ public class VisibilityTrigger : MonoBehaviour
                 obj.SetActive(visible);
             }
         }
-        /*
+        */
         foreach (GameObject obj in targetObjects)
         {
             if (visible)
@@ -50,10 +69,10 @@ public class VisibilityTrigger : MonoBehaviour
             }
             else
             {
-                originalLayer = obj.layer;
+                //originalLayer = obj.layer;
                 obj.layer = invisibleLayer;
             }
         }
-        */
+        
     }
 }

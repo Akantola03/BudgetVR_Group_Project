@@ -240,7 +240,7 @@ RectTransform:
   m_GameObject: {fileID: 30532238}
   m_LocalRotation: {x: -0.7071058, y: 0.0011724681, z: 0.0011724681, w: 0.7071058}
   m_LocalPosition: {x: 0, y: 0, z: 2}
-  m_LocalScale: {x: 13.59, y: 14.238001, z: 14.92}
+  m_LocalScale: {x: 13.59, y: 14.238001, z: 19.34}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2013608765}
@@ -553,10 +553,10 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1932477683}
-  - {fileID: 1077183059}
   - {fileID: 623443729}
   - {fileID: 568764840}
   - {fileID: 838290416}
+  - {fileID: 1077183059}
   m_Father: {fileID: 308483103}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &72864590
@@ -585,7 +585,7 @@ GameObject:
   - component: {fileID: 119681782}
   - component: {fileID: 119681784}
   - component: {fileID: 119681783}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: NeptuneMarker
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -600,13 +600,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 119681781}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.08944955, z: -0}
-  m_LocalScale: {x: 0.042935785, y: 0.042935785, z: 0.042935785}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: -0}
+  m_LocalScale: {x: 8, y: 8, z: 8}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1033469882}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!23 &119681783
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -663,7 +663,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 119681781}
-  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+  m_Mesh: {fileID: -2124705421725058983, guid: 85263b774d52bfc45b84cf0dbe8dea7e, type: 3}
 --- !u!1 &129445613
 GameObject:
   m_ObjectHideFlags: 0
@@ -1402,7 +1402,7 @@ GameObject:
   - component: {fileID: 172099952}
   - component: {fileID: 172099954}
   - component: {fileID: 172099953}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: MercuryMarker
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1417,13 +1417,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 172099951}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 3.77, z: 0}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 4, y: 4, z: 4}
   m_ConstrainProportionsScale: 1
   m_Children: []
-  m_Father: {fileID: 1300594644}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Father: {fileID: 596204677}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!23 &172099953
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1480,7 +1480,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 172099951}
-  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+  m_Mesh: {fileID: -2124705421725058983, guid: 85263b774d52bfc45b84cf0dbe8dea7e, type: 3}
 --- !u!1 &176236451
 GameObject:
   m_ObjectHideFlags: 0
@@ -2162,7 +2162,6 @@ GameObject:
   - component: {fileID: 250744451}
   - component: {fileID: 250744450}
   - component: {fileID: 250744453}
-  - component: {fileID: 250744454}
   m_Layer: 0
   m_Name: Uranus
   m_TagString: Untagged
@@ -2276,20 +2275,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotate
   rotationSpeed: -20.882
---- !u!114 &250744454
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 250744448}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 68c1f30e92154784fa687c0ccb07e7c9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VisibilityTrigger
-  targetObjects:
-  - {fileID: 1156015361}
 --- !u!1 &266920041
 GameObject:
   m_ObjectHideFlags: 0
@@ -2303,7 +2288,6 @@ GameObject:
   - component: {fileID: 266920044}
   - component: {fileID: 266920043}
   - component: {fileID: 266920046}
-  - component: {fileID: 266920047}
   m_Layer: 0
   m_Name: Earth
   m_TagString: Untagged
@@ -2323,8 +2307,7 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.009174311, y: 0.009174311, z: 0.009174311}
   m_ConstrainProportionsScale: 1
-  m_Children:
-  - {fileID: 987442862}
+  m_Children: []
   m_Father: {fileID: 765041652}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!135 &266920043
@@ -2418,20 +2401,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotate
   rotationSpeed: 15
---- !u!114 &266920047
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 266920041}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 68c1f30e92154784fa687c0ccb07e7c9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VisibilityTrigger
-  targetObjects:
-  - {fileID: 987442861}
 --- !u!1 &267403034
 GameObject:
   m_ObjectHideFlags: 0
@@ -3008,7 +2977,6 @@ GameObject:
   - component: {fileID: 300968668}
   - component: {fileID: 300968667}
   - component: {fileID: 300968670}
-  - component: {fileID: 300968671}
   m_Layer: 0
   m_Name: Mars
   m_TagString: Untagged
@@ -3028,8 +2996,7 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.0048623853, y: 0.0048623853, z: 0.0048623853}
   m_ConstrainProportionsScale: 1
-  m_Children:
-  - {fileID: 2117471692}
+  m_Children: []
   m_Father: {fileID: 938245771}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!135 &300968667
@@ -3123,20 +3090,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotate
   rotationSpeed: 14.622
---- !u!114 &300968671
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 300968665}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 68c1f30e92154784fa687c0ccb07e7c9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VisibilityTrigger
-  targetObjects:
-  - {fileID: 2117471691}
 --- !u!1 &306839500
 GameObject:
   m_ObjectHideFlags: 0
@@ -3442,7 +3395,6 @@ GameObject:
   - component: {fileID: 315539966}
   - component: {fileID: 315539965}
   - component: {fileID: 315539968}
-  - component: {fileID: 315539969}
   m_Layer: 0
   m_Name: Jupiter
   m_TagString: Untagged
@@ -3556,20 +3508,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotate
   rotationSpeed: 36.254
---- !u!114 &315539969
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 315539963}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 68c1f30e92154784fa687c0ccb07e7c9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VisibilityTrigger
-  targetObjects:
-  - {fileID: 1049272249}
 --- !u!1 &372621933
 GameObject:
   m_ObjectHideFlags: 0
@@ -4029,6 +3967,7 @@ Transform:
   m_Children:
   - {fileID: 698393094}
   - {fileID: 476410631}
+  - {fileID: 1084045826}
   - {fileID: 2104951369}
   m_Father: {fileID: 308483103}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -4214,7 +4153,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 61.9}
+  m_AnchoredPosition: {x: 0, y: 82.3}
   m_SizeDelta: {x: 120, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &452966705
@@ -5707,6 +5646,7 @@ Transform:
   - {fileID: 1300594644}
   - {fileID: 1367641267}
   - {fileID: 176236452}
+  - {fileID: 172099952}
   m_Father: {fileID: 308483103}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &596204678
@@ -5736,7 +5676,6 @@ GameObject:
   - component: {fileID: 623443733}
   - component: {fileID: 623443732}
   - component: {fileID: 623443731}
-  - component: {fileID: 623443730}
   m_Layer: 0
   m_Name: SaturnCollider
   m_TagString: Untagged
@@ -5759,20 +5698,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 72864589}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &623443730
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 623443728}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 68c1f30e92154784fa687c0ccb07e7c9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VisibilityTrigger
-  targetObjects:
-  - {fileID: 1077183056}
 --- !u!135 &623443731
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -6693,7 +6618,6 @@ GameObject:
   - component: {fileID: 698393096}
   - component: {fileID: 698393095}
   - component: {fileID: 698393099}
-  - component: {fileID: 698393100}
   m_Layer: 0
   m_Name: Venus
   m_TagString: Untagged
@@ -6713,8 +6637,7 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.008715596, y: 0.008715596, z: 0.008715596}
   m_ConstrainProportionsScale: 1
-  m_Children:
-  - {fileID: 1084045826}
+  m_Children: []
   m_Father: {fileID: 401531072}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!135 &698393095
@@ -6808,20 +6731,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotate
   rotationSpeed: -0.062
---- !u!114 &698393100
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 698393093}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 68c1f30e92154784fa687c0ccb07e7c9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VisibilityTrigger
-  targetObjects:
-  - {fileID: 1084045825}
 --- !u!1 &712082084
 GameObject:
   m_ObjectHideFlags: 0
@@ -7258,6 +7167,7 @@ Transform:
   m_Children:
   - {fileID: 266920042}
   - {fileID: 1310619055}
+  - {fileID: 987442862}
   - {fileID: 1625134115}
   - {fileID: 1713859111}
   m_Father: {fileID: 308483103}
@@ -8299,10 +8209,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VisibilityTrigger
   targetObjects:
+  - {fileID: 172099951}
+  - {fileID: 1084045825}
+  - {fileID: 987442861}
+  - {fileID: 2117471691}
+  - {fileID: 1049272249}
+  - {fileID: 1077183056}
+  - {fileID: 1156015361}
+  - {fileID: 119681781}
   - {fileID: 1979972319}
-  - {fileID: 2013608764}
-  - {fileID: 1654333227}
-  - {fileID: 1076651296}
 --- !u!1 &938245770
 GameObject:
   m_ObjectHideFlags: 0
@@ -8338,6 +8253,7 @@ Transform:
   - {fileID: 300968666}
   - {fileID: 2110641141}
   - {fileID: 372621934}
+  - {fileID: 2117471692}
   m_Father: {fileID: 308483103}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &938245772
@@ -8770,7 +8686,7 @@ GameObject:
   - component: {fileID: 987442862}
   - component: {fileID: 987442864}
   - component: {fileID: 987442863}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: EarthMarker
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8785,13 +8701,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 987442861}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 2.5, z: 0}
-  m_LocalScale: {x: 2, y: 2, z: 2}
+  m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 6, y: 6, z: 6}
   m_ConstrainProportionsScale: 1
   m_Children: []
-  m_Father: {fileID: 266920042}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Father: {fileID: 765041652}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!23 &987442863
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -8848,7 +8764,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 987442861}
-  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+  m_Mesh: {fileID: -2124705421725058983, guid: 85263b774d52bfc45b84cf0dbe8dea7e, type: 3}
 --- !u!1 &1008290400
 GameObject:
   m_ObjectHideFlags: 0
@@ -9218,8 +9134,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278251775
-  m_fontColor: {r: 1, g: 0.94259137, b: 0, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -9319,8 +9235,8 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 119681782}
   - {fileID: 1952382080}
+  - {fileID: 119681782}
   - {fileID: 1024868057}
   - {fileID: 1479988304}
   m_Father: {fileID: 308483103}
@@ -9835,13 +9751,13 @@ GameObject:
   - component: {fileID: 1049272250}
   - component: {fileID: 1049272252}
   - component: {fileID: 1049272251}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: JupiterMarker
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1049272250
 Transform:
   m_ObjectHideFlags: 0
@@ -9850,13 +9766,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1049272249}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0, y: 0.10091743, z: 0}
-  m_LocalScale: {x: 0.030275228, y: 0.030275228, z: 0.030275228}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 14, y: 14, z: 14}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1107207612}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!23 &1049272251
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -9913,7 +9829,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1049272249}
-  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+  m_Mesh: {fileID: -2124705421725058983, guid: 85263b774d52bfc45b84cf0dbe8dea7e, type: 3}
 --- !u!1 &1062761729
 GameObject:
   m_ObjectHideFlags: 0
@@ -10113,7 +10029,11 @@ MonoBehaviour:
   m_text: 'By
 
 
-    BudgetVR group'
+    Atte Kantola
+
+    &
+
+    Otto Kaasinen'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -10204,13 +10124,13 @@ GameObject:
   - component: {fileID: 1077183059}
   - component: {fileID: 1077183058}
   - component: {fileID: 1077183057}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: SaturnMarker
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!23 &1077183057
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -10267,7 +10187,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1077183056}
-  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+  m_Mesh: {fileID: -2124705421725058983, guid: 85263b774d52bfc45b84cf0dbe8dea7e, type: 3}
 --- !u!4 &1077183059
 Transform:
   m_ObjectHideFlags: 0
@@ -10276,13 +10196,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1077183056}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.0942, z: 0}
-  m_LocalScale: {x: 0.05, y: 0.05, z: 0.05}
+  m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 20, y: 20, z: 20}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 72864589}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!1 &1084045825
 GameObject:
   m_ObjectHideFlags: 0
@@ -10294,7 +10214,7 @@ GameObject:
   - component: {fileID: 1084045826}
   - component: {fileID: 1084045828}
   - component: {fileID: 1084045827}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: VenusMarker
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10309,13 +10229,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1084045825}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 2.5, z: 0}
-  m_LocalScale: {x: 2, y: 2, z: 2}
+  m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 6, y: 6, z: 6}
   m_ConstrainProportionsScale: 1
   m_Children: []
-  m_Father: {fileID: 698393094}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Father: {fileID: 401531072}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!23 &1084045827
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -10372,7 +10292,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1084045825}
-  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+  m_Mesh: {fileID: -2124705421725058983, guid: 85263b774d52bfc45b84cf0dbe8dea7e, type: 3}
 --- !u!1 &1101856142
 GameObject:
   m_ObjectHideFlags: 0
@@ -10597,8 +10517,8 @@ GameObject:
   - component: {fileID: 1156015362}
   - component: {fileID: 1156015364}
   - component: {fileID: 1156015363}
-  m_Layer: 0
-  m_Name: Uranus Marker
+  m_Layer: 10
+  m_Name: UranusMarker
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10612,13 +10532,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1156015361}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.5, y: -0.5, z: -0.5, w: 0.5}
-  m_LocalPosition: {x: 0, y: 0.09174309, z: 0}
-  m_LocalScale: {x: 0.044036675, y: 0.044036675, z: 0.044036694}
+  m_LocalRotation: {x: 0.70710677, y: 0, z: 0, w: 0.70710677}
+  m_LocalPosition: {x: 0, y: 0, z: -0}
+  m_LocalScale: {x: 8, y: 8, z: 8}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1678756873}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: -90, z: -90}
 --- !u!23 &1156015363
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -10675,7 +10595,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1156015361}
-  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+  m_Mesh: {fileID: -2124705421725058983, guid: 85263b774d52bfc45b84cf0dbe8dea7e, type: 3}
 --- !u!1 &1156544717
 GameObject:
   m_ObjectHideFlags: 0
@@ -11634,7 +11554,6 @@ GameObject:
   - component: {fileID: 1300594646}
   - component: {fileID: 1300594645}
   - component: {fileID: 1300594648}
-  - component: {fileID: 1300594649}
   m_Layer: 0
   m_Name: Mercury
   m_TagString: Untagged
@@ -11654,8 +11573,7 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.0034862387, y: 0.0034862387, z: 0.0034862387}
   m_ConstrainProportionsScale: 1
-  m_Children:
-  - {fileID: 172099952}
+  m_Children: []
   m_Father: {fileID: 596204677}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!135 &1300594645
@@ -11749,20 +11667,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotate
   rotationSpeed: 0.256
---- !u!114 &1300594649
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1300594643}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 68c1f30e92154784fa687c0ccb07e7c9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VisibilityTrigger
-  targetObjects:
-  - {fileID: 172099951}
 --- !u!1 &1310619054
 GameObject:
   m_ObjectHideFlags: 0
@@ -12367,6 +12271,82 @@ MonoBehaviour:
   twistMultiplierOverride: 0
   dwellTimerOverride: 2
   SceneName: Venus_Scene
+--- !u!1 &1393591762
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1393591763}
+  - component: {fileID: 1393591765}
+  - component: {fileID: 1393591764}
+  m_Layer: 5
+  m_Name: Image
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1393591763
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1393591762}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.16, y: 0.16, z: 0.16}
+  m_ConstrainProportionsScale: 1
+  m_Children:
+  - {fileID: 1788188889}
+  m_Father: {fileID: 2013608765}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 45.4, y: 28.7}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1393591764
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1393591762}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 2100000, guid: 2e433f50e00987147b04c18c9d4f8c0a, type: 2}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1393591765
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1393591762}
+  m_CullTransparentMesh: 1
 --- !u!1001 &1396276942
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14174,7 +14154,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.254717, g: 0.254717, b: 0.254717, a: 1}
+  m_Color: {r: 0.048593827, g: 0.7924528, b: 0.13254076, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -14819,8 +14799,8 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 250744449}
   - {fileID: 1156015362}
+  - {fileID: 250744449}
   - {fileID: 249656303}
   - {fileID: 1937344244}
   m_Father: {fileID: 308483103}
@@ -15620,6 +15600,81 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1776332992}
   m_CullTransparentMesh: 1
+--- !u!1 &1788188888
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1788188889}
+  - component: {fileID: 1788188891}
+  - component: {fileID: 1788188890}
+  m_Layer: 5
+  m_Name: Image
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1788188889
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1788188888}
+  m_LocalRotation: {x: -0, y: -0, z: 0.38268343, w: 0.92387956}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1393591763}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 45}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -0.20024109, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1788188890
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1788188888}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 2100000, guid: 37918760461185245ad7a187382531be, type: 2}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1788188891
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1788188888}
+  m_CullTransparentMesh: 1
 --- !u!1001 &1863297011
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16292,7 +16347,6 @@ GameObject:
   - component: {fileID: 1952382082}
   - component: {fileID: 1952382081}
   - component: {fileID: 1952382084}
-  - component: {fileID: 1952382085}
   m_Layer: 0
   m_Name: Neptune
   m_TagString: Untagged
@@ -16406,20 +16460,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotate
   rotationSpeed: 22.346
---- !u!114 &1952382085
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1952382079}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 68c1f30e92154784fa687c0ccb07e7c9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VisibilityTrigger
-  targetObjects:
-  - {fileID: 119681781}
 --- !u!1 &1979972319
 GameObject:
   m_ObjectHideFlags: 0
@@ -16589,6 +16629,7 @@ RectTransform:
   m_Children:
   - {fileID: 452966704}
   - {fileID: 30532239}
+  - {fileID: 1393591763}
   m_Father: {fileID: 640912856}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -16616,9 +16657,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "PLANEETTOJEN TUTKIMINEN:\n\nKeskity johonkin pikku-planeettoista ja k\xE4\xE4nn\xE4
-    p\xE4\xE4t\xE4si.\n\nNAPIT:\n\nNapit toimivat, kun niit\xE4 tuijottaa pari sekuntia.\n\nN\xC4KYM\xC4N
-    VAIHTO:\n\nTapahtuu N\xC4KYM\xC4T-paneelista."
+  m_text: "PLANEETTOJEN TUTKIMINEN:\n\n1. Keskity johonkin pikku-planeettoista.\n2.
+    Kun n\xE4et t\xE4m\xE4n symbolin    k\xE4\xE4nn\xE4 p\xE4\xE4t\xE4si.\n\n\tNAPIT
+    / PAINIKKEET:\n\nNapit toimivat, kun niit\xE4 tuijottaa pari sekuntia.\n\n\tN\xC4KYM\xC4N
+    VAIHTO:\n\nTapahtuu viereisest\xF6 N\xC4KYM\xC4T-paneelista."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -16652,8 +16694,8 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
-  m_VerticalAlignment: 1024
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -17157,8 +17199,7 @@ GameObject:
   - component: {fileID: 2117471692}
   - component: {fileID: 2117471695}
   - component: {fileID: 2117471694}
-  - component: {fileID: 2117471693}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: MarsMarker
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17173,34 +17214,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2117471691}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 3.76, z: 0}
-  m_LocalScale: {x: 4, y: 4, z: 4}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 6, y: 6, z: 6}
   m_ConstrainProportionsScale: 1
   m_Children: []
-  m_Father: {fileID: 300968666}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!135 &2117471693
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2117471691}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Father: {fileID: 938245771}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!23 &2117471694
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -17257,7 +17277,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2117471691}
-  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+  m_Mesh: {fileID: -2124705421725058983, guid: 85263b774d52bfc45b84cf0dbe8dea7e, type: 3}
 --- !u!1 &2141178854
 GameObject:
   m_ObjectHideFlags: 0
