@@ -240,7 +240,7 @@ RectTransform:
   m_GameObject: {fileID: 30532238}
   m_LocalRotation: {x: -0.7071058, y: 0.0011724681, z: 0.0011724681, w: 0.7071058}
   m_LocalPosition: {x: 0, y: 0, z: 2}
-  m_LocalScale: {x: 12.85, y: 14.238001, z: 14.92}
+  m_LocalScale: {x: 13.59, y: 14.238001, z: 14.92}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2013608765}
@@ -783,8 +783,8 @@ TrailRenderer:
       m_RotationOrder: 4
     colorGradient:
       serializedVersion: 2
-      key0: {r: 1, g: 0, b: 1, a: 1}
-      key1: {r: 1, g: 0, b: 1, a: 1}
+      key0: {r: 1, g: 1, b: 1, a: 1}
+      key1: {r: 1, g: 1, b: 1, a: 1}
       key2: {r: 0, g: 0, b: 0, a: 0}
       key3: {r: 0, g: 0, b: 0, a: 0}
       key4: {r: 0, g: 0, b: 0, a: 0}
@@ -1078,8 +1078,8 @@ TrailRenderer:
       m_RotationOrder: 4
     colorGradient:
       serializedVersion: 2
-      key0: {r: 1, g: 0, b: 1, a: 1}
-      key1: {r: 1, g: 0, b: 1, a: 1}
+      key0: {r: 0, g: 1, b: 0.96857256, a: 1}
+      key1: {r: 0, g: 1, b: 0.96857256, a: 1}
       key2: {r: 0, g: 0, b: 0, a: 0}
       key3: {r: 0, g: 0, b: 0, a: 0}
       key4: {r: 0, g: 0, b: 0, a: 0}
@@ -1418,7 +1418,7 @@ Transform:
   m_GameObject: {fileID: 172099951}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 3, z: 0}
+  m_LocalPosition: {x: 0, y: 3.77, z: 0}
   m_LocalScale: {x: 4, y: 4, z: 4}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -1725,8 +1725,8 @@ TrailRenderer:
       m_RotationOrder: 4
     colorGradient:
       serializedVersion: 2
-      key0: {r: 1, g: 0, b: 1, a: 1}
-      key1: {r: 1, g: 0, b: 1, a: 1}
+      key0: {r: 1, g: 0.5490196, b: 0, a: 1}
+      key1: {r: 1, g: 0.5490196, b: 0, a: 1}
       key2: {r: 0, g: 0, b: 0, a: 0}
       key3: {r: 0, g: 0, b: 0, a: 0}
       key4: {r: 0, g: 0, b: 0, a: 0}
@@ -2066,10 +2066,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "TYYPPI: Kaasuj\xE4ttil\xE4inen\nKOKO: 4 x Maa\nKESKI L\xC4MP\xD6TILA:
-    -195 \xB0C\nKUUT: 28\n__________________________\n\nUranus on ainut planeetta,
-    joka kiert\xE4\xE4 Aurinkoa \"kyljell\xE4\xE4n\".\r\nUranuksellakin on renkaat,
-    tosin hyvin himme\xE4t.\n\n"
+  m_text: "TYYPPI: Kaasuj\xE4ttil\xE4inen\nKOKO: 4 x Maa\nKESKIL\xC4MP\xD6TILA: -195\xB0C\nKUUT:
+    28 (Ariel, Oberon, Titania, Umbriel, ...)\n__________________________\n\nUranus
+    on ainut planeetta, joka kiert\xE4\xE4 Aurinkoa \"kyljell\xE4\xE4n\".\r\nUranuksellakin
+    on renkaat, tosin hyvin himme\xE4t.\n\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2275,7 +2275,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 488800ae9d4b2f8438d3bb2baf133ce2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotate
-  rotationSpeed: -20.89
+  rotationSpeed: -20.882
 --- !u!114 &250744454
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2956,8 +2956,8 @@ TrailRenderer:
       m_RotationOrder: 4
     colorGradient:
       serializedVersion: 2
-      key0: {r: 1, g: 0, b: 1, a: 1}
-      key1: {r: 1, g: 0, b: 1, a: 1}
+      key0: {r: 0, g: 0.7269901, b: 1, a: 1}
+      key1: {r: 0, g: 0.7269901, b: 1, a: 1}
       key2: {r: 0, g: 0, b: 0, a: 0}
       key3: {r: 0, g: 0, b: 0, a: 0}
       key4: {r: 0, g: 0, b: 0, a: 0}
@@ -3122,7 +3122,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 488800ae9d4b2f8438d3bb2baf133ce2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotate
-  rotationSpeed: 14.56
+  rotationSpeed: 14.622
 --- !u!114 &300968671
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3555,7 +3555,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 488800ae9d4b2f8438d3bb2baf133ce2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotate
-  rotationSpeed: 36.23
+  rotationSpeed: 36.254
 --- !u!114 &315539969
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4360,10 +4360,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "TYYPPI: kiviplaneetta\nKOKO: 0.95 * Maa\nPINTA L\xC4MP\xD6TILA: 464\nP\xC4IV\xC4N
-    KESTO: 243 p\nKUUT: 0\n______________________\n\nVenus on aurinkokunnan \nkuumin
-    planeetta johtuen sen paksusta kaasukeh\xE4st\xE4.\nSit\xE4 kutsutaan my\xF6s
-    Maan sisarplaneetaksi.\n\n"
+  m_text: "TYYPPI: kiviplaneetta\nKOKO: 0.95 * Maa\nKESKIL\xC4MP\xD6TILA: 464\xB0C\nKUUT:
+    0\n______________________\n\nVenus on aurinkokunnan \nkuumin planeetta johtuen
+    sen paksusta kaasukeh\xE4st\xE4.\nSit\xE4 kutsutaan my\xF6s Maan sisarplaneetaksi.\n\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -5039,9 +5038,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "TYYPPI: Kaasuj\xE4ttilainen\nKOKO: 11 x Maa\nPINTA L\xC4MP\xD6TILA: -110
-    \xB0C\nKUUT: 95\n__________________________\n\nJupiter on koko Aurinkokunnan
-    suurin planeetta.\r\nSen iso punainen piste on jo 350 raivonnut myrsky.\n\n"
+  m_text: "TYYPPI: Kaasuj\xE4ttilainen\nKOKO: 11 x Maa\nKESKIL\xC4MP\xD6TILA: -110\xB0C\nKUUT:
+    95 (Callisto, Europa, Ganymede, Io, ...)\n__________________________\n\nJupiter
+    on koko Aurinkokunnan suurin planeetta.\r\nSen iso punainen piste on jo 350 raivonnut
+    myrsky.\n\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -5433,10 +5433,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "TYYPPI: Kaasuj\xE4ttil\xE4inen\nKOKO: 1.9 x Maa\nPINTA L\xC4MP\xD6TILA:
-    -140 \xB0C\nKUUT: 146\n__________________________\n\nSaturnuksen komeat renkaat
-    koostuvat suurimmaksi osaksi j\xE4\xE4st\xE4 ja kivest\xE4.\r\nRenkaat ovat leveydelt\xE4\xE4n
-    noin 270,000 km, mutta vain parin kilometrin paksuiset.\n\n"
+  m_text: "TYYPPI: Kaasuj\xE4ttil\xE4inen\nKOKO: 1.9 x Maa\nKESKIL\xC4MP\xD6TILA:
+    -140\xB0C\nKUUT: 146 (Enceladus, Mimas, Titan, ...)\n__________________________\n\nSaturnuksen
+    komeat renkaat koostuvat suurimmaksi osaksi j\xE4\xE4st\xE4 ja kivest\xE4.\r\nRenkaat
+    ovat leveydelt\xE4\xE4n noin 270,000 km, mutta vain parin kilometrin paksuiset.\n\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -5635,8 +5635,8 @@ TrailRenderer:
       m_RotationOrder: 4
     colorGradient:
       serializedVersion: 2
-      key0: {r: 1, g: 0, b: 1, a: 1}
-      key1: {r: 1, g: 0, b: 1, a: 1}
+      key0: {r: 0.9828756, g: 1, b: 0.0047169924, a: 1}
+      key1: {r: 0.9828756, g: 1, b: 0.0047169924, a: 1}
       key2: {r: 0, g: 0, b: 0, a: 0}
       key3: {r: 0, g: 0, b: 0, a: 0}
       key4: {r: 0, g: 0, b: 0, a: 0}
@@ -6125,6 +6125,135 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 649292874}
   m_CullTransparentMesh: 1
+--- !u!1 &659084947
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 659084949}
+  - component: {fileID: 659084948}
+  m_Layer: 0
+  m_Name: Audio Source
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &659084948
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 659084947}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: a7b6cfc7e98d03448962b4c100cd47a4, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &659084949
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 659084947}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 183.16594, y: 7.27, z: 3.30913}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &659926897
 GameObject:
   m_ObjectHideFlags: 0
@@ -6678,7 +6807,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 488800ae9d4b2f8438d3bb2baf133ce2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotate
-  rotationSpeed: 1
+  rotationSpeed: -0.062
 --- !u!114 &698393100
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7368,8 +7497,8 @@ TrailRenderer:
       m_RotationOrder: 4
     colorGradient:
       serializedVersion: 2
-      key0: {r: 1, g: 0, b: 1, a: 1}
-      key1: {r: 1, g: 0, b: 1, a: 1}
+      key0: {r: 0, g: 0.33869207, b: 1, a: 1}
+      key1: {r: 0, g: 0.33869207, b: 1, a: 1}
       key2: {r: 0, g: 0, b: 0, a: 0}
       key3: {r: 0, g: 0, b: 0, a: 0}
       key4: {r: 0, g: 0, b: 0, a: 0}
@@ -7884,14 +8013,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 907292807}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0.3420201, z: 0, w: 0.9396927}
+  m_LocalRotation: {x: 0, y: -0.81360847, z: 0, w: 0.58141315}
   m_LocalPosition: {x: 182.9, y: 8.549999, z: 3.3992758}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 959308593}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: -40, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -108.9, z: 0}
 --- !u!54 &907292810
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -8906,7 +9035,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1024868056}
   m_LocalRotation: {x: 0, y: -0.13796324, z: 0, w: 0.9904374}
-  m_LocalPosition: {x: 0, y: 0, z: 0.02117}
+  m_LocalPosition: {x: 0, y: 0, z: 0.02095}
   m_LocalScale: {x: 0.000091743095, y: 0.00009174313, z: 0.00012844037}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -8917,7 +9046,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: -15.86, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.03193, y: 0}
+  m_AnchoredPosition: {x: 0.03117, y: 0}
   m_SizeDelta: {x: 75, y: 110}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1024868058
@@ -8940,9 +9069,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "TYYPPI: Kaasuj\xE4ttil\xE4inen\nKOKO: 3.9 x Maa\nKESKI L\xC4MP\xD6TILA: 
-    -200 \xB0C\nKUUT: 16\n__________________________\n\nNeptunus on Aurinkokunnan
-    kaukaisin planeetta.\r\nSen tuulet voivat saavuttaa jopa 2,100 km/h tuntinopeuden.\n\n"
+  m_text: "TYYPPI: Kaasuj\xE4ttil\xE4inen\nKOKO: 3.9 x Maa\nKESKIL\xC4MP\xD6TILA: 
+    -200 \xB0C\nKUUT: 16 (Nereid, Proteus, Triton)\n__________________________\n\nNeptunus
+    on Aurinkokunnan kaukaisin planeetta.\r\nSen tuulet voivat saavuttaa jopa 2,100
+    km/h tuntinopeuden.\nMaan suurin mitattu tuulen nopeus oli 0,133 km/h.\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -10267,13 +10397,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1101856142}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.72771287, z: 0, w: 0.685882}
+  m_LocalRotation: {x: 0, y: 0.6697789, z: 0, w: 0.7425606}
   m_LocalPosition: {x: 0.53084993, y: 0, z: 0.26931998}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 308483103}
-  m_LocalEulerAnglesHint: {x: 0, y: 93.39, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 84.1, z: 0}
 --- !u!1 &1107207611
 GameObject:
   m_ObjectHideFlags: 0
@@ -10483,7 +10613,7 @@ Transform:
   m_GameObject: {fileID: 1156015361}
   serializedVersion: 2
   m_LocalRotation: {x: 0.5, y: -0.5, z: -0.5, w: 0.5}
-  m_LocalPosition: {x: 0, y: 0.09174309, z: -0}
+  m_LocalPosition: {x: 0, y: 0.09174309, z: 0}
   m_LocalScale: {x: 0.044036675, y: 0.044036675, z: 0.044036694}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -11618,7 +11748,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 488800ae9d4b2f8438d3bb2baf133ce2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotate
-  rotationSpeed: 0.0064
+  rotationSpeed: 0.256
 --- !u!114 &1300594649
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11962,10 +12092,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "TYYPPI: Kiviplaneetta\nKOKO: 0.38 x Maa\nKESKI L\xC4MP\xD6TILA: 167 \xB0C\nKUUT:
-    0\n__________________________\n\nMerkurius on pienin ja l\xE4himp\xE4n\xE4 Aurinkoa
-    oleva planeetta.\r\nSill\xE4 ei ole mainittavaa kaasukeh\xE4\xE4, joten l\xE4mp\xF6tilat\r\nvaihtelevat
-    sen pinnalla rajusti v\xE4lilll\xE4 -180 \xB0C ja 430 \xB0C.\n\n"
+  m_text: "TYYPPI: Kiviplaneetta\nKOKO: 0.38 x Maa\nKESKIL\xC4MP\xD6TILA: 167\xB0C\nKUUT:
+    0\n__________________________\n\nMerkurius on pienin (ei juuri Maan Kuuta isompi)
+    ja l\xE4himp\xE4n\xE4 Aurinkoa oleva planeetta.\r\nSill\xE4 ei ole mainittavaa
+    kaasukeh\xE4\xE4, joten l\xE4mp\xF6tilat\r\nvaihtelevat sen pinnalla rajusti
+    v\xE4lilll\xE4 -180 \xB0C ja 430 \xB0C.\n\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -12904,7 +13035,7 @@ TrailRenderer:
       m_RotationOrder: 4
     colorGradient:
       serializedVersion: 2
-      key0: {r: 1, g: 0, b: 1, a: 1}
+      key0: {r: 1, g: 0, b: 1.0000001, a: 1}
       key1: {r: 1, g: 0, b: 1, a: 1}
       key2: {r: 0, g: 0, b: 0, a: 0}
       key3: {r: 0, g: 0, b: 0, a: 0}
@@ -13862,11 +13993,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "TYYPPI: Kiviplaneetta\nKOKO: 1 x Maa\nKESKI L\xC4MP\xD6TILA: 15 \xB0C\nP\xC4IV\xC4N
-    KESTO: 24 h\nKUUT: 1\n______________________________\n\nMaan suurin el\xE4v\xE4
-    organismi on er\xE4s Yhdysvaltojen Oregonissa kasvava\r\nm\xE4ntymesisieni rihmasto
-    (Armillaria ostoyae). Se kattaa yli 8 km^2 aluueen ja on arviolta 2400 vuotta
-    vanha.\n\n"
+  m_text: "TYYPPI: Kiviplaneetta\nKOKO: 1 x Maa\nKESKIL\xC4MP\xD6TILA: 15\xB0C\nKUUT:
+    1\n______________________________\n\nMaan suurin el\xE4v\xE4 organismi on er\xE4s
+    Yhdysvaltojen Oregonissa kasvava\r\nm\xE4ntymesisieni rihmasto (Armillaria ostoyae).
+    Se kattaa yli 8 km^2 aluueen ja on arviolta 2400 vuotta vanha.\n\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -14689,8 +14819,8 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1156015362}
   - {fileID: 250744449}
+  - {fileID: 1156015362}
   - {fileID: 249656303}
   - {fileID: 1937344244}
   m_Father: {fileID: 308483103}
@@ -14835,13 +14965,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1713859110}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0.1409013, z: 0, w: 0.9900237}
+  m_LocalRotation: {x: 0, y: -0.30984685, z: 0, w: 0.9507865}
   m_LocalPosition: {x: -0.00068, y: 0, z: 0.01277}
   m_LocalScale: {x: 0.009174311, y: 0.009174311, z: 0.009174311}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 765041652}
-  m_LocalEulerAnglesHint: {x: 0, y: -16.2, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -36.1, z: 0}
 --- !u!1001 &1714861561
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15996,7 +16126,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 488800ae9d4b2f8438d3bb2baf133ce2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotate
-  rotationSpeed: 33.78
+  rotationSpeed: 33.645
 --- !u!1 &1934490495
 GameObject:
   m_ObjectHideFlags: 0
@@ -16275,7 +16405,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 488800ae9d4b2f8438d3bb2baf133ce2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotate
-  rotationSpeed: 22.35
+  rotationSpeed: 22.346
 --- !u!114 &1952382085
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16486,9 +16616,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "PLANEETTOJEN TUTKIMINEN:\nKeskity johonkin pikku-planeettoista ja k\xE4\xE4nn\xE4
-    p\xE4\xE4t\xE4si.\n\nNAPIT:\nNapit toimivat, kun niit\xE4 tuijottaa pari sekuntia.\n\nN\xC4KYM\xC4N
-    VAIHTO:\nTapahtuu N\xC4KYM\xC4T-paneelista."
+  m_text: "PLANEETTOJEN TUTKIMINEN:\n\nKeskity johonkin pikku-planeettoista ja k\xE4\xE4nn\xE4
+    p\xE4\xE4t\xE4si.\n\nNAPIT:\n\nNapit toimivat, kun niit\xE4 tuijottaa pari sekuntia.\n\nN\xC4KYM\xC4N
+    VAIHTO:\n\nTapahtuu N\xC4KYM\xC4T-paneelista."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -16866,13 +16996,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2104951368}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.1805191, z: 0, w: 0.98357147}
+  m_LocalRotation: {x: 0, y: 0.08280819, z: 0, w: 0.9965655}
   m_LocalPosition: {x: 0.00697, y: 0, z: 0.00929}
   m_LocalScale: {x: 0.009174311, y: 0.009174311, z: 0.009174311}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 401531072}
-  m_LocalEulerAnglesHint: {x: 0, y: 20.8, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 9.5, z: 0}
 --- !u!1 &2110641140
 GameObject:
   m_ObjectHideFlags: 0
@@ -16899,7 +17029,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2110641140}
   m_LocalRotation: {x: 0, y: 0.29237175, z: 0, w: 0.9563048}
-  m_LocalPosition: {x: 0, y: 0, z: 0.00393}
+  m_LocalPosition: {x: 0, y: 0, z: 0.00445}
   m_LocalScale: {x: 0.00009174313, y: 0.00009174313, z: 0.00012844041}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -16911,7 +17041,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 34, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.01078, y: 0}
+  m_AnchoredPosition: {x: 0.01001, y: 0}
   m_SizeDelta: {x: 75, y: 110}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2110641142
@@ -16934,8 +17064,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "TYYPPI: Kiviplaneetta\nKOKO: 0.53 x Maa\nPINTA L\xC4MP\xD6TILA: 464\nKUUT:
-    2 (Phobo, Deimos)\n__________________________\n\nAurinkounnan suurin tulivuori
+  m_text: "TYYPPI: Kiviplaneetta\nKOKO: 0.53 x Maa\nKESKIL\xC4MP\xD6TILA: -65\xB0C\nKUUT:
+    2 (Phobos, Deimos)\n__________________________\n\nAurinkounnan suurin tulivuori
     on Marsin Olympos Mons. \r\nSe on noin 2.5 kertaa korkeampi kuin Mount Everest.\n\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -17044,8 +17174,8 @@ Transform:
   m_GameObject: {fileID: 2117471691}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 2.5, z: 0}
-  m_LocalScale: {x: 3, y: 3, z: 3}
+  m_LocalPosition: {x: 0, y: 3.76, z: 0}
+  m_LocalScale: {x: 4, y: 4, z: 4}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 300968666}
@@ -17194,8 +17324,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294919213
-  m_fontColor: {r: 0.1745283, g: 0.26762408, b: 1, a: 1}
+    rgba: 4294964013
+  m_fontColor: {r: 0.1745283, g: 0.9529412, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -17413,3 +17543,4 @@ SceneRoots:
   - {fileID: 1979972324}
   - {fileID: 640912856}
   - {fileID: 933962677}
+  - {fileID: 659084949}

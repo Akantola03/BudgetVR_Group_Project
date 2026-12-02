@@ -5,6 +5,14 @@ public class VisibilityTrigger : MonoBehaviour
 
     [SerializeField] public GameObject[] targetObjects;
 
+    private int invisibleLayer;
+    private int originalLayer;
+
+    void Start()
+    {
+        invisibleLayer = LayerMask.NameToLayer("Invisible");
+    }
+
 
     void OnTriggerEnter(Collider other)
     {
@@ -25,6 +33,7 @@ public class VisibilityTrigger : MonoBehaviour
 
     private void SetVisibility(bool visible)
     {
+        
         foreach (GameObject obj in targetObjects)
         {
             if (obj != null)
@@ -32,5 +41,19 @@ public class VisibilityTrigger : MonoBehaviour
                 obj.SetActive(visible);
             }
         }
+        /*
+        foreach (GameObject obj in targetObjects)
+        {
+            if (visible)
+            {
+                obj.layer = originalLayer;
+            }
+            else
+            {
+                originalLayer = obj.layer;
+                obj.layer = invisibleLayer;
+            }
+        }
+        */
     }
 }
