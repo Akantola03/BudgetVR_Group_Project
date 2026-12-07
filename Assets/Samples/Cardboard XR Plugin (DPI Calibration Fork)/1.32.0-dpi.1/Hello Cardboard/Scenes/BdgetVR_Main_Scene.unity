@@ -770,8 +770,8 @@ TrailRenderer:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
-        time: 0.0033111572
-        value: 0.2403984
+        time: 0
+        value: 0.74040604
         inSlope: 0
         outSlope: 0
         tangentMode: 0
@@ -1065,8 +1065,8 @@ TrailRenderer:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
-        time: 0.0033111572
-        value: 0.2403984
+        time: 0
+        value: 0.74040604
         inSlope: 0
         outSlope: 0
         tangentMode: 0
@@ -1712,8 +1712,8 @@ TrailRenderer:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
-        time: 0.0033111572
-        value: 0.2403984
+        time: 0
+        value: 0.74040604
         inSlope: 0
         outSlope: 0
         tangentMode: 0
@@ -2429,13 +2429,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 267403034}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.401, y: 5.2857127, z: -0.217}
+  m_LocalRotation: {x: -0, y: 0.021704033, z: -0, w: 0.99976444}
+  m_LocalPosition: {x: -0.4230474, y: 5.2857127, z: -0.1976715}
   m_LocalScale: {x: 0.041666668, y: 3.5714288, z: 0.041666668}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1979972324}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 2.487, z: 0}
 --- !u!114 &267403036
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2449,7 +2449,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
   interactModeOverride: 2
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 2
   dwellTimerOverride: 0
   teleportPoint: {fileID: 2104951368}
   player: {fileID: 907292808}
@@ -2912,8 +2912,8 @@ TrailRenderer:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
-        time: 0.0033111572
-        value: 0.2403984
+        time: 0
+        value: 0.74040604
         inSlope: 0
         outSlope: 0
         tangentMode: 0
@@ -3129,7 +3129,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: -45.4}
-  m_SizeDelta: {x: 100, y: 40}
+  m_SizeDelta: {x: 150, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &306839502
 MonoBehaviour:
@@ -3143,7 +3143,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e56a01b4a83a6c84daffa45deb7ce897, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
-  interactModeOverride: 1
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 2
   teleportPoint: {fileID: 641883386}
@@ -3168,7 +3168,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 110, y: 42, z: 0.03}
+  m_Size: {x: 175, y: 68.4, z: 0.03}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &306839504
 MonoBehaviour:
@@ -3606,7 +3606,7 @@ Light:
     serializedVersion: 2
     m_Bits: 4294967295
   m_RenderingLayerMask: 1
-  m_Lightmapping: 1
+  m_Lightmapping: 2
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1
@@ -3675,7 +3675,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 22.5, y: -42.700005}
-  m_SizeDelta: {x: 100, y: 40}
+  m_SizeDelta: {x: 120, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &390727924
 MonoBehaviour:
@@ -3771,7 +3771,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e56a01b4a83a6c84daffa45deb7ce897, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
-  interactModeOverride: 1
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 2
   teleportPoint: {fileID: 641883386}
@@ -3796,7 +3796,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 110, y: 42, z: 0.03}
+  m_Size: {x: 126.1, y: 74.3, z: 0.03}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &401478423
 GameObject:
@@ -4014,13 +4014,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 437921592}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.424, y: 4.87, z: 0.1892}
+  m_LocalRotation: {x: -0, y: 0.021704033, z: -0, w: 0.99976444}
+  m_LocalPosition: {x: -0.42842612, y: 4.8699994, z: 0.20915645}
   m_LocalScale: {x: 0.035, y: 3, z: 0.035}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1979972324}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 2.487, z: 0}
 --- !u!114 &437921594
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4034,7 +4034,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
   interactModeOverride: 2
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 2
   dwellTimerOverride: 0
   teleportPoint: {fileID: 838290415}
   player: {fileID: 907292808}
@@ -4153,7 +4153,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 82.3}
+  m_AnchoredPosition: {x: 0, y: 87.6}
   m_SizeDelta: {x: 120, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &452966705
@@ -4577,7 +4577,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e56a01b4a83a6c84daffa45deb7ce897, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
-  interactModeOverride: 1
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 2
   teleportPoint: {fileID: 641883386}
@@ -5088,13 +5088,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 535987752}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.279, y: 5.2857127, z: 0.376}
+  m_LocalRotation: {x: -0, y: 0.021704033, z: -0, w: 0.99976444}
+  m_LocalPosition: {x: -0.27544913, y: 5.2857127, z: 0.38949347}
   m_LocalScale: {x: 0.041666668, y: 3.5714288, z: 0.041666668}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1979972324}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 2.487, z: 0}
 --- !u!135 &535987754
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -5186,7 +5186,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
   interactModeOverride: 2
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 2
   dwellTimerOverride: 0
   teleportPoint: {fileID: 1479988303}
   player: {fileID: 907292808}
@@ -5561,8 +5561,8 @@ TrailRenderer:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
-        time: 0.0033111572
-        value: 0.2403984
+        time: 0
+        value: 0.74040604
         inSlope: 0
         outSlope: 0
         tangentMode: 0
@@ -5907,7 +5907,7 @@ Transform:
   m_GameObject: {fileID: 641883386}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 19.285713, z: 0}
+  m_LocalPosition: {x: 0, y: 20, z: 0}
   m_LocalScale: {x: 0.16666667, y: -14.285715, z: 0.09389671}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6422,8 +6422,8 @@ TrailRenderer:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
-        time: 0.0033111572
-        value: 0.2403984
+        time: 0
+        value: 0.74040604
         inSlope: 0
         outSlope: 0
         tangentMode: 0
@@ -6502,13 +6502,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 686741522}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.367, y: 5.2857127, z: 0.292}
+  m_LocalRotation: {x: -0, y: 0.021704033, z: -0, w: 0.99976444}
+  m_LocalPosition: {x: -0.3670095, y: 5.2857127, z: 0.30938476}
   m_LocalScale: {x: 0.041666668, y: 3.5714288, z: 0.041666668}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1979972324}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 2.487, z: 0}
 --- !u!135 &686741524
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -6600,7 +6600,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
   interactModeOverride: 2
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 2
   dwellTimerOverride: 0
   teleportPoint: {fileID: 1937344243}
   player: {fileID: 907292808}
@@ -6987,7 +6987,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e56a01b4a83a6c84daffa45deb7ce897, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
-  interactModeOverride: 1
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 1
   teleportPoint: {fileID: 641883386}
@@ -7187,6 +7187,143 @@ MonoBehaviour:
   orbitAround: {fileID: 308483099}
   orbitingSpeed: 15
   isOrbiting: 0
+--- !u!1 &795714527
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 795714528}
+  - component: {fileID: 795714530}
+  - component: {fileID: 795714529}
+  m_Layer: 5
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &795714528
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 795714527}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1953029983}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &795714529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 795714527}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: toiminto
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4281479730
+  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 4
+  m_fontSizeBase: 4
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &795714530
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 795714527}
+  m_CullTransparentMesh: 1
 --- !u!1001 &818242399
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7394,8 +7531,8 @@ TrailRenderer:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
-        time: 0.0033111572
-        value: 0.2403984
+        time: 0
+        value: 0.74040604
         inSlope: 0
         outSlope: 0
         tangentMode: 0
@@ -7667,7 +7804,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e56a01b4a83a6c84daffa45deb7ce897, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
-  interactModeOverride: 1
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 2
   teleportPoint: {fileID: 641883386}
@@ -7924,7 +8061,7 @@ Transform:
   m_GameObject: {fileID: 907292807}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0.81360847, z: 0, w: 0.58141315}
-  m_LocalPosition: {x: 182.9, y: 8.549999, z: 3.3992758}
+  m_LocalPosition: {x: 182.9, y: 8.6, z: 3.3992758}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -8009,13 +8146,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 914537851}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.464, y: 5.2857127, z: -0.048}
+  m_LocalRotation: {x: -0, y: 0.021704033, z: -0, w: 0.99976444}
+  m_LocalPosition: {x: -0.47865805, y: 5.2857127, z: -0.026089825}
   m_LocalScale: {x: 0.041666668, y: 3.5714288, z: 0.041666668}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1979972324}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 2.487, z: 0}
 --- !u!135 &914537853
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -8107,7 +8244,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
   interactModeOverride: 2
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 2
   dwellTimerOverride: 0
   teleportPoint: {fileID: 372621933}
   player: {fileID: 907292808}
@@ -8804,7 +8941,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: -22.4, y: -43.6}
-  m_SizeDelta: {x: 100, y: 40}
+  m_SizeDelta: {x: 120, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!65 &1008290402
 BoxCollider:
@@ -8825,7 +8962,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 110, y: 42, z: 0.03}
+  m_Size: {x: 123.4, y: 70.6, z: 0.03}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1008290403
 MonoBehaviour:
@@ -8834,12 +8971,12 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1008290400}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a0648b400ac93a9449da5efa7aa0b0c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneController
-  interactModeOverride: 1
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 2
   SceneName: Venus_Scene
@@ -9381,13 +9518,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1036697388}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.457, y: 5.2857127, z: 0.059}
+  m_LocalRotation: {x: -0, y: 0.021704033, z: -0, w: 0.99976444}
+  m_LocalPosition: {x: -0.46703848, y: 5.2857127, z: 0.08051579}
   m_LocalScale: {x: 0.041666668, y: 3.5714288, z: 0.041666668}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1979972324}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 2.487, z: 0}
 --- !u!135 &1036697390
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -9479,7 +9616,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
   interactModeOverride: 2
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 2
   dwellTimerOverride: 0
   teleportPoint: {fileID: 1368001431}
   player: {fileID: 907292808}
@@ -9617,7 +9754,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 28.3, y: -44}
-  m_SizeDelta: {x: 100, y: 40}
+  m_SizeDelta: {x: 120, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1044025749
 MonoBehaviour:
@@ -9631,7 +9768,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e56a01b4a83a6c84daffa45deb7ce897, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
-  interactModeOverride: 1
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 2
   teleportPoint: {fileID: 641883386}
@@ -9656,7 +9793,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 110, y: 42, z: 0.03}
+  m_Size: {x: 126.5, y: 71.7, z: 0.03}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1044025751
 MonoBehaviour:
@@ -10403,13 +10540,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1147261692}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.229, y: 8.199999, z: -0.35}
+  m_LocalRotation: {x: -0, y: 0.021704033, z: -0, w: 0.99976444}
+  m_LocalPosition: {x: -0.257, y: 8.199999, z: -0.338}
   m_LocalScale: {x: 0.10000001, y: 8.571429, z: 0.10000001}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1979972324}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 2.487, z: 0}
 --- !u!135 &1147261694
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -10501,7 +10638,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
   interactModeOverride: 2
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 2
   dwellTimerOverride: 0
   teleportPoint: {fileID: 1101856142}
   player: {fileID: 907292808}
@@ -10649,7 +10786,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e56a01b4a83a6c84daffa45deb7ce897, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
-  interactModeOverride: 1
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 2
   teleportPoint: {fileID: 641883386}
@@ -11811,8 +11948,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 22.5, y: -43.6}
-  m_SizeDelta: {x: 100, y: 40}
+  m_AnchoredPosition: {x: 23.6, y: -43.6}
+  m_SizeDelta: {x: 120, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1354873671
 MonoBehaviour:
@@ -11826,7 +11963,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e56a01b4a83a6c84daffa45deb7ce897, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
-  interactModeOverride: 1
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 2
   teleportPoint: {fileID: 641883386}
@@ -11851,7 +11988,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 110, y: 42, z: 0.03}
+  m_Size: {x: 129.5, y: 75.7, z: 0.03}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1354873673
 MonoBehaviour:
@@ -12150,7 +12287,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: -22.4, y: -42.7}
-  m_SizeDelta: {x: 100, y: 40}
+  m_SizeDelta: {x: 120, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1368387541
 MonoBehaviour:
@@ -12253,7 +12390,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 110, y: 42, z: 0.03}
+  m_Size: {x: 126.1, y: 74.3, z: 0.03}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1368387545
 MonoBehaviour:
@@ -12267,7 +12404,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0648b400ac93a9449da5efa7aa0b0c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneController
-  interactModeOverride: 1
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 2
   SceneName: Venus_Scene
@@ -12306,7 +12443,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 45.4, y: 28.7}
+  m_AnchoredPosition: {x: 52, y: -7.7}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1393591764
@@ -13002,8 +13139,8 @@ TrailRenderer:
       serializedVersion: 2
       m_Curve:
       - serializedVersion: 3
-        time: 0.0033111572
-        value: 0.2403984
+        time: 0
+        value: 0.74040604
         inSlope: 0
         outSlope: 0
         tangentMode: 0
@@ -13355,7 +13492,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 22.5, y: -43.6}
-  m_SizeDelta: {x: 100, y: 40}
+  m_SizeDelta: {x: 120, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1523066670
 MonoBehaviour:
@@ -13369,7 +13506,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e56a01b4a83a6c84daffa45deb7ce897, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
-  interactModeOverride: 1
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 2
   teleportPoint: {fileID: 641883386}
@@ -13394,7 +13531,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 110, y: 42, z: 0.03}
+  m_Size: {x: 123.4, y: 70.6, z: 0.03}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1523066672
 MonoBehaviour:
@@ -13791,7 +13928,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: -22.4, y: -43.600002}
-  m_SizeDelta: {x: 100, y: 40}
+  m_SizeDelta: {x: 120, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!65 &1594806755
 BoxCollider:
@@ -13812,7 +13949,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 110, y: 42, z: 0.03}
+  m_Size: {x: 130, y: 76.9, z: 0.03}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1594806756
 MonoBehaviour:
@@ -13821,12 +13958,12 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1594806753}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a0648b400ac93a9449da5efa7aa0b0c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneController
-  interactModeOverride: 1
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 2
   SceneName: Mercury_Scene
@@ -14191,7 +14328,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e56a01b4a83a6c84daffa45deb7ce897, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
-  interactModeOverride: 1
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 1
   teleportPoint: {fileID: 933962676}
@@ -14769,6 +14906,143 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1662103949}
   m_CullTransparentMesh: 1
+--- !u!1 &1675069530
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1675069531}
+  - component: {fileID: 1675069533}
+  - component: {fileID: 1675069532}
+  m_Layer: 5
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1675069531
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1675069530}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2086792554}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1675069532
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1675069530}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: toiminto
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4281479730
+  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 4
+  m_fontSizeBase: 4
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1675069533
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1675069530}
+  m_CullTransparentMesh: 1
 --- !u!1 &1678756872
 GameObject:
   m_ObjectHideFlags: 0
@@ -14978,7 +15252,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -3910990755373119420, guid: e9944293fdec2ba46aa1320e766083fd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.421
+      value: -0.42544556
       objectReference: {fileID: 0}
     - target: {fileID: -3910990755373119420, guid: e9944293fdec2ba46aa1320e766083fd, type: 3}
       propertyPath: m_LocalPosition.y
@@ -14986,11 +15260,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -3910990755373119420, guid: e9944293fdec2ba46aa1320e766083fd, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.189
+      value: 0.20884079
       objectReference: {fileID: 0}
     - target: {fileID: -3910990755373119420, guid: e9944293fdec2ba46aa1320e766083fd, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.99976444
       objectReference: {fileID: 0}
     - target: {fileID: -3910990755373119420, guid: e9944293fdec2ba46aa1320e766083fd, type: 3}
       propertyPath: m_LocalRotation.x
@@ -14998,7 +15272,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -3910990755373119420, guid: e9944293fdec2ba46aa1320e766083fd, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0
+      value: 0.021704033
       objectReference: {fileID: 0}
     - target: {fileID: -3910990755373119420, guid: e9944293fdec2ba46aa1320e766083fd, type: 3}
       propertyPath: m_LocalRotation.z
@@ -15010,7 +15284,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -3910990755373119420, guid: e9944293fdec2ba46aa1320e766083fd, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
+      value: 2.487
       objectReference: {fileID: 0}
     - target: {fileID: -3910990755373119420, guid: e9944293fdec2ba46aa1320e766083fd, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -15154,7 +15428,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e56a01b4a83a6c84daffa45deb7ce897, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
-  interactModeOverride: 1
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 2
   teleportPoint: {fileID: 641883386}
@@ -15291,13 +15565,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1739309591}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.344, y: 5.2857127, z: -0.289}
+  m_LocalRotation: {x: -0, y: 0.021704033, z: -0, w: 0.99976444}
+  m_LocalPosition: {x: -0.3692678, y: 5.2857127, z: -0.27204797}
   m_LocalScale: {x: 0.041666668, y: 3.5714288, z: 0.041666668}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1979972324}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 2.487, z: 0}
 --- !u!135 &1739309593
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -15389,7 +15663,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
   interactModeOverride: 2
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 2
   dwellTimerOverride: 0
   teleportPoint: {fileID: 176236451}
   player: {fileID: 907292808}
@@ -15422,13 +15696,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1752354289}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.445, y: 5.2857127, z: -0.145}
+  m_LocalRotation: {x: -0, y: 0.021704033, z: -0, w: 0.99976444}
+  m_LocalPosition: {x: -0.46391806, y: 5.2857127, z: -0.12381506}
   m_LocalScale: {x: 0.041666668, y: 3.5714288, z: 0.041666668}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1979972324}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 2.487, z: 0}
 --- !u!135 &1752354291
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -15520,7 +15794,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeleportToPoint
   interactModeOverride: 2
-  twistMultiplierOverride: 0
+  twistMultiplierOverride: 2
   dwellTimerOverride: 0
   teleportPoint: {fileID: 1713859110}
   player: {fileID: 907292808}
@@ -15796,7 +16070,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: -25.4, y: -44}
-  m_SizeDelta: {x: 100, y: 40}
+  m_SizeDelta: {x: 120, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!65 &1884331522
 BoxCollider:
@@ -15817,7 +16091,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 110, y: 42, z: 0.03}
+  m_Size: {x: 126.5, y: 71.7, z: 0.03}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1884331523
 MonoBehaviour:
@@ -15826,12 +16100,12 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1884331520}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a0648b400ac93a9449da5efa7aa0b0c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneController
-  interactModeOverride: 1
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 2
   SceneName: Venus_Scene
@@ -16460,6 +16734,127 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotate
   rotationSpeed: 22.346
+--- !u!1 &1953029982
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1953029983}
+  - component: {fileID: 1953029986}
+  - component: {fileID: 1953029985}
+  - component: {fileID: 1953029984}
+  m_Layer: 5
+  m_Name: Button (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1953029983
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1953029982}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 795714528}
+  m_Father: {fileID: 2013608765}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 30, y: 15}
+  m_SizeDelta: {x: 30, y: 10}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1953029984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1953029982}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1953029985}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &1953029985
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1953029982}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 0.9925884, b: 0.015686274, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1953029986
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1953029982}
+  m_CullTransparentMesh: 1
 --- !u!1 &1979972319
 GameObject:
   m_ObjectHideFlags: 0
@@ -16584,7 +16979,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 389255506}
-  - {fileID: 641883387}
   - {fileID: 1147261693}
   - {fileID: 1739309592}
   - {fileID: 267403035}
@@ -16595,6 +16989,7 @@ Transform:
   - {fileID: 437921593}
   - {fileID: 686741523}
   - {fileID: 535987753}
+  - {fileID: 641883387}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2013608764
@@ -16630,12 +17025,14 @@ RectTransform:
   - {fileID: 452966704}
   - {fileID: 30532239}
   - {fileID: 1393591763}
+  - {fileID: 2086792554}
+  - {fileID: 1953029983}
   m_Father: {fileID: 640912856}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 182.658, y: 8.5}
-  m_SizeDelta: {x: 130, y: 140}
+  m_SizeDelta: {x: 130, y: 150}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2013608766
 MonoBehaviour:
@@ -16657,10 +17054,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "PLANEETTOJEN TUTKIMINEN:\n\n1. Keskity johonkin pikku-planeettoista.\n2.
-    Kun n\xE4et t\xE4m\xE4n symbolin    k\xE4\xE4nn\xE4 p\xE4\xE4t\xE4si.\n\n\tNAPIT
-    / PAINIKKEET:\n\nNapit toimivat, kun niit\xE4 tuijottaa pari sekuntia.\n\n\tN\xC4KYM\xC4N
-    VAIHTO:\n\nTapahtuu viereisest\xF6 N\xC4KYM\xC4T-paneelista."
+  m_text: "\tMIT\xC4 VOIT TEHD\xC4:\n- Vierailla planeetoilla\n- Katsoa planeettojen
+    kiertoratoja\n\n\t\tMITEN:\n1. Katso esinett\xE4 (planeetta tai painiketta:              
+    tai              )        \n\n2. Kun n\xE4e\xE4t t\xE4m\xE4n symbolin\n    k\xE4\xE4nn\xE4
+    p\xE4\xE4t\xE4si sivuttain\n\n\tN\xC4KYM\xC4N VAIHTO:\nTapahtuu viereisest\xE4
+    N\xC4KYM\xC4T-paneelista."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -17013,6 +17411,127 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2065577795}
+  m_CullTransparentMesh: 1
+--- !u!1 &2086792553
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2086792554}
+  - component: {fileID: 2086792557}
+  - component: {fileID: 2086792556}
+  - component: {fileID: 2086792555}
+  m_Layer: 5
+  m_Name: Button
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2086792554
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2086792553}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1675069531}
+  m_Father: {fileID: 2013608765}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -11.2, y: 15}
+  m_SizeDelta: {x: 30, y: 10}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2086792555
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2086792553}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 2086792556}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &2086792556
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2086792553}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.0141509175, g: 1, b: 0.11135197, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &2086792557
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2086792553}
   m_CullTransparentMesh: 1
 --- !u!1 &2104951368
 GameObject:

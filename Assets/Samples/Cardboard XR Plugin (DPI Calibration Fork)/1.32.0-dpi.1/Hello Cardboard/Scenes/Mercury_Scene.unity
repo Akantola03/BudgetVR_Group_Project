@@ -848,7 +848,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0648b400ac93a9449da5efa7aa0b0c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneController
-  interactModeOverride: 1
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 2
   SceneName: BdgetVR_Main_Scene
