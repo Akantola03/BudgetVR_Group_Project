@@ -8922,7 +8922,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1008290401
 RectTransform:
   m_ObjectHideFlags: 0
@@ -8979,7 +8979,7 @@ MonoBehaviour:
   interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 2
-  SceneName: Venus_Scene
+  SceneName: Mars_Scene
 --- !u!114 &1008290404
 MonoBehaviour:
   m_ObjectHideFlags: 0
